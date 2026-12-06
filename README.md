@@ -40,3 +40,4 @@ pytest
 ## License
 
 MIT
+.
